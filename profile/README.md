@@ -8,9 +8,20 @@ Businesses of different sizes, industries and countries should be able to run th
 
 ERP4us will always be free to use and self-host, including for businesses. There will never be a paid Enterprise edition. No ERP4us features will be reserved for paying customers. If you choose a hosting provider, its usual hosting costs may apply.
 
-**Early development:** the local Rust Master Data service stores and retrieves articles in MongoDB. Independent services own their rules and data and integrate through published contracts. A browser shell, durable events and an order-to-procurement workflow are roadmap goals.
+**Status: integration preview.** The [local quickstart](https://github.com/erp4us-org/erp4us#run-the-first-slice) shows how to register and retrieve an article with synthetic data.
 
-[Website](https://erp4us-org.github.io/) · Official domain: `erp4us.org` · [Application](https://github.com/erp4us-org/erp4us) · [Roadmap](https://github.com/erp4us-org/erp4us/blob/main/ROADMAP.md)
+[Website](https://erp4us-org.github.io/) · Official domain: `erp4us.org` · [Roadmap](https://github.com/erp4us-org/erp4us/blob/main/ROADMAP.md)
+
+## Project repositories
+
+| Repository | What belongs there |
+|---|---|
+| [erp4us](https://github.com/erp4us-org/erp4us) | Rust business services and the central roadmap, architecture, and requirements. |
+| [erp4us-ui](https://github.com/erp4us-org/erp4us-ui) | The Angular workspace, design system, and browser tests. |
+| [erp4us-sdk](https://github.com/erp4us-org/erp4us-sdk) | Shared technical Rust libraries, language-neutral protocol schemas, and compatibility fixtures. |
+| [erp4us-platform](https://github.com/erp4us-org/erp4us-platform) | Public installation and integration tooling: Docker Compose, `erpctl`, integration tests, and platform release manifests. |
+
+The UI, SDK, and Platform repositories are public, with their initial code staged in draft migration PRs. Follow the [migration tracker](https://github.com/erp4us-org/erp4us/issues/190) for integration and cutover progress.
 
 ## Take part
 
