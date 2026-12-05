@@ -21,7 +21,7 @@ ERP4us will always be free to use and self-host, including for businesses. There
 | [erp4us-sdk](https://github.com/erp4us-org/erp4us-sdk) | Shared technical Rust libraries, language-neutral protocol schemas, and compatibility fixtures. |
 | [erp4us-platform](https://github.com/erp4us-org/erp4us-platform) | Public installation and integration tooling: Docker Compose, `erpctl`, integration tests, and platform release manifests. |
 
-The UI, SDK, and Platform repositories are public, with their initial code staged in draft migration PRs. Follow the [migration tracker](https://github.com/erp4us-org/erp4us/issues/190) for integration and cutover progress.
+The initial development baselines for all four project repositories (Core, UI, SDK, and Platform) have been integrated into their respective main branches. ERP4us remains an integration preview under active development; no production-ready distribution has been released yet. Follow the [migration tracker](https://github.com/erp4us-org/erp4us/issues/190) for remaining migration, integration, and cutover activities.
 
 ## Take part
 
