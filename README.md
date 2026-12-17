@@ -1,7 +1,10 @@
-# erp4us organization resources
+# erp4us community files
 
-The [organization landing page](profile/README.md) lists the public project repositories and their responsibilities. The root policies and `.github/` templates are defaults for repositories without local equivalents; repository-specific guidance takes precedence. Edit Markdown in a branch, preview it on GitHub, and submit a signed-off PR. No build tools required.
+Edit the [organization profile](profile/README.md), shared policies and
+[templates](.github/) here. Repository-specific files take precedence.
 
-Run `python3 scripts/check.py` from a clone to check issue-template metadata and local policy links. GitHub runs the same check on pushes and pull requests.
+Preview Markdown and run `python3 scripts/check.py` to validate the templates
+and local links. No build is needed.
 
-[Monthly dependency review and critical security fixes](docs/dependency-maintenance.md) describes the organization-wide process and repository gates. A monthly workflow opens the tracking issue without changing dependencies or merging code.
+See [Contributing](CONTRIBUTING.md), [dependency maintenance](docs/dependency-maintenance.md)
+and the [installation and Workspace guides](https://erp4us-org.github.io/docs/).
