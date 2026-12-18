@@ -4,13 +4,15 @@
 
 **ERP by everyone, for everyone.**
 
+**Free to use and self-host, including for businesses – never a paid enterprise edition.**
+
 *“Can we ship on Friday if the motors arrive a day late?”*
 
 That question connects sales, purchasing, stock and production. We're building a self-hosted,
 open-source ERP for small businesses so the people doing the work can ask it in one place,
 check the underlying records and decide what to do next.
 
-[Website](https://erp4us.org/) · [Deutsch](https://erp4us.org/de/) · [Installation](https://erp4us.org/docs/install/) · [Demos](https://erp4us.org/demos/) · [Roadmap](https://github.com/erp4us-org/erp4us/blob/main/ROADMAP.md)
+[Website](https://erp4us.org/en/) · [Deutsch](https://erp4us.org/) · [Installation](https://erp4us.org/en/docs/install/) · [Demos](https://erp4us.org/en/demos/) · [Roadmap](https://github.com/erp4us-org/erp4us/blob/main/ROADMAP.md)
 
 ## <img src="https://raw.githubusercontent.com/erp4us-org/.github/main/profile/search.svg" width="22" height="22" alt=""> Try the workspace
 
@@ -28,29 +30,33 @@ the AI assistant a follow-up question. You review proposed changes before confir
 
 </details>
 
-**Early development.** These screenshots show the [Angular workspace](https://github.com/erp4us-org/erp4us-ui/tree/250a3e2c5f2af6cad41e419da93476f89187fe76) running with synthetic NovaMotion data.
+**Early development.** These screenshots show the [Angular workspace](https://github.com/erp4us-org/erp4us-ui/tree/dc8db3cf91832482e524724079b1e2394b49ec96) running with synthetic NovaMotion data.
 Use fictional data for evaluation. Our first goal is to take a small machine builder from quotation
 through purchasing and goods receipt to shipment.
 
-## A design idea for tracking orders
+## Track orders across departments
 
-### <img src="https://raw.githubusercontent.com/erp4us-org/.github/main/profile/board.svg" width="22" height="22" alt=""> One Kanban board across departments
+Available now in the workspace, with synthetic data.
 
-Imagine moving from the morning overview to a board of open orders. An order is waiting
-for motors. Its card shows the promised ship date, the missing parts and who is following up.
+### <img src="https://raw.githubusercontent.com/erp4us-org/.github/main/profile/board.svg" width="22" height="22" alt=""> Order board
 
-### <img src="https://raw.githubusercontent.com/erp4us-org/.github/main/profile/history.svg" width="22" height="22" alt=""> One order file with a timeline
+Every open order by stage, from order received through procurement, production and inspection
+to shipment. Cards flag missing parts, supply delays and overdue dates, so assembly sees which
+orders are waiting and sales sees which promises are at risk.
 
-Open the card to see the supplier's revised delivery date alongside the purchase order,
-the email that changed the plan and the decision to reschedule assembly. The next person
-can see what changed and why.
+![Order board with twelve orders in five stages; cards flagged Parts missing, Supply delay and Overdue](https://raw.githubusercontent.com/erp4us-org/.github/main/profile/board.jpg)
 
-Both views are concepts. [Tell us what you would need on the card](https://github.com/erp4us-org/erp4us/discussions).
+### <img src="https://raw.githubusercontent.com/erp4us-org/.github/main/profile/history.svg" width="22" height="22" alt=""> Order file with a timeline
+
+Open a card to see the linked quotation and purchase orders, a timeline with the supplier's
+revised delivery date, the mail that changed it and its attachment, and what to do next.
+The next person can see what changed and why.
+
+![Blocked order file: a purchase order arrives two days after the delivery date, with the timeline and the next step](https://raw.githubusercontent.com/erp4us-org/.github/main/profile/order-file.jpg)
+
+[Tell us what you would need on the card](https://github.com/erp4us-org/erp4us/discussions).
 
 ## <img src="https://raw.githubusercontent.com/erp4us-org/.github/main/profile/people.svg" width="22" height="22" alt=""> Build with us
-
-erp4us is free to use and self-host, including for businesses. There will never be a paid
-enterprise edition.
 
 | Repository | Content |
 |---|---|
