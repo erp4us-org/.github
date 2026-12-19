@@ -1,4 +1,6 @@
-# erp4us organization resources
+# Not Another Business System
+
+[Logo-Paket · Brand assets](brand/README.md)
 
 The [organization landing page](profile/README.md) lists the public project repositories and their responsibilities. The root policies and `.github/` templates are defaults for repositories without local equivalents; repository-specific guidance takes precedence. Edit Markdown in a branch, preview it on GitHub, and submit a signed-off PR. No build tools required.
 
