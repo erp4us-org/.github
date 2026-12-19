@@ -9,22 +9,25 @@
 We’re a handful of engineers from Germany’s machine-building industry. We got tired of
 lists of lists and meetings to prepare for meetings. We want time to build good machines again.
 
-**Not Another Business System** is the idea behind erp4us.
+**Not Another Business System** is an open-source ERP built by a community with roots in Germany’s machine-building industry.
+It’s for small and medium-sized businesses, from local workshops to custom machine builders and manufacturing companies.
+You decide where it runs, how you adapt it and who owns your data.
 
-**Free to use and self-host, including for businesses – never a paid enterprise edition.**
+**Free. Forever. Including for commercial use.**
 
-*“Can we ship on Friday if the motors arrive a day late?”*
+[Website](https://notbs.org/en/) · [Installation](https://notbs.org/en/docs/install/) · [Demos](https://notbs.org/en/demos/) · [Roadmap](https://github.com/notbs-org/core/blob/main/ROADMAP.md)
 
-That question connects sales, purchasing, stock and production. We're building a self-hosted,
-open-source ERP for small businesses so the people doing the work can ask it in one place,
-check the underlying records and decide what to do next.
+## Can we ship on Friday if the motor arrives a day late?
 
-[Website](https://erp4us.org/en/) · [Deutsch](https://erp4us.org/) · [Installation](https://erp4us.org/en/docs/install/) · [Demos](https://erp4us.org/en/demos/) · [Roadmap](https://github.com/notbs-org/core/blob/main/ROADMAP.md)
+The answer depends on purchasing, the warehouse and sales. In a small business, one
+person often handles several of those jobs. We want everyone to be able to open the
+same order and see what’s missing, who promised what and what to do next.
 
 ## <img src="https://raw.githubusercontent.com/notbs-org/.github/main/profile/search.svg" width="22" height="22" alt=""> Try the workspace
 
-Search for `motor` to find parts by name or number. Open an article to check stock or ask
-the AI assistant a follow-up question. You review proposed changes before confirming them.
+Search for `motor` in the [live demo](https://demo.notbs.org/) to find parts by name
+or number. Open an article to check stock or ask the AI assistant a follow-up question.
+You review proposed changes before confirming them.
 
 ![Workspace search showing a motor mounting plate and two motors](https://raw.githubusercontent.com/notbs-org/.github/main/profile/search.jpg)
 
@@ -61,7 +64,7 @@ The next person can see what changed and why.
 
 ![Blocked order file: a purchase order arrives two days after the delivery date, with the timeline and the next step](https://raw.githubusercontent.com/notbs-org/.github/main/profile/order-file.jpg)
 
-[Tell us what you would need on the card](https://github.com/notbs-org/core/discussions).
+[Tell us what you would need on the card](https://github.com/orgs/notbs-org/discussions).
 
 ## <img src="https://raw.githubusercontent.com/notbs-org/.github/main/profile/people.svg" width="22" height="22" alt=""> Build with us
 
@@ -73,5 +76,7 @@ The next person can see what changed and why.
 | [platform](https://github.com/notbs-org/platform) | Installation and operations |
 
 Tell us how your business handles a customer ordering ten units when only six are
-in stock. [Join the discussion](https://github.com/notbs-org/core/discussions) or
+in stock. [Join the discussion](https://github.com/orgs/notbs-org/discussions) or
 [contribute](https://github.com/notbs-org/core/blob/main/CONTRIBUTING.md).
+
+You can also support our work through [GitHub Sponsors](https://github.com/sponsors/notbs-org).
