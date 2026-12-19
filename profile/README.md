@@ -2,69 +2,66 @@
 
 # erp4us
 
-**ERP by everyone, for everyone.**
+[English](https://github.com/erp4us-org/.github/blob/main/profile/README.en.md) · [Manifest](https://github.com/erp4us-org/.github/blob/main/MANIFESTO.md) · [Vision](https://github.com/erp4us-org/.github/blob/main/VISION.md)
 
-**Free to use and self-host, including for businesses – never a paid enterprise edition.**
+**Wir bauen Produkte. Keine Bürokratie.**
 
-*“Can we ship on Friday if the motors arrive a day late?”*
+Wir sind ein paar Ingenieure aus dem deutschen Maschinenbau. Wir hatten genug von
+Listen, die andere Listen verwalten, und von Vorbesprechungen für Besprechungen.
+Wir wollen wieder Zeit haben, gute Maschinen zu bauen.
 
-That question connects sales, purchasing, stock and production. We're building a self-hosted,
-open-source ERP for small businesses so the people doing the work can ask it in one place,
-check the underlying records and decide what to do next.
+**Not Another Business System** ist unser Leitgedanke. Mit erp4us entwickeln wir
+gemeinsam ein Open-Source-ERP für kleine Betriebe. Du kannst es selbst betreiben.
+Es bleibt auch für Unternehmen kostenlos, ohne kostenpflichtige Enterprise-Version.
 
-[Website](https://erp4us.org/en/) · [Deutsch](https://erp4us.org/) · [Installation](https://erp4us.org/en/docs/install/) · [Demos](https://erp4us.org/en/demos/) · [Roadmap](https://github.com/erp4us-org/erp4us/blob/main/ROADMAP.md)
+[Website](https://erp4us.org/) · [Installation](https://erp4us.org/docs/install/) · [Demos](https://erp4us.org/demos/) · [Roadmap](https://github.com/erp4us-org/erp4us/blob/main/ROADMAP.md)
 
-## <img src="https://raw.githubusercontent.com/erp4us-org/.github/main/profile/search.svg" width="22" height="22" alt=""> Try the workspace
+## Können wir am Freitag liefern, wenn der Motor einen Tag später kommt?
 
-Search for `motor` to find parts by name or number. Open an article to check stock or ask
-the AI assistant a follow-up question. You review proposed changes before confirming them.
+Die Antwort steckt in Einkauf, Lager und Vertrieb. Wir wollen, dass alle Beteiligten
+am selben Auftrag sehen, was fehlt, wer etwas zugesagt hat und was jetzt zu tun ist.
 
-![Workspace search showing a motor mounting plate and two motors](https://raw.githubusercontent.com/erp4us-org/.github/main/profile/search.jpg)
+### <img src="https://raw.githubusercontent.com/erp4us-org/.github/main/profile/search.svg" width="22" height="22" alt=""> Einen Artikel finden
+
+Suche nach `motor`, öffne einen Artikel und prüfe den Bestand. Du kannst auch dem
+Assistenten eine Anschlussfrage stellen. Vorgeschlagene Änderungen prüfst und bestätigst du selbst.
+
+![Suche mit einer Motorhalterung und zwei Motoren](https://raw.githubusercontent.com/erp4us-org/.github/main/profile/search.jpg)
 
 <details>
-<summary>See today's work and the article list</summary>
+<summary>Tagesübersicht und Artikelliste ansehen</summary>
 
-![Daily overview with overdue orders and supplier confirmations](https://raw.githubusercontent.com/erp4us-org/.github/main/profile/start.jpg)
+![Tagesübersicht mit überfälligen Aufträgen und Lieferbestätigungen](https://raw.githubusercontent.com/erp4us-org/.github/main/profile/start.jpg)
 
-![Article list showing available quantities, incoming stock and purchase prices](https://raw.githubusercontent.com/erp4us-org/.github/main/profile/products.jpg)
+![Artikelliste mit verfügbaren Mengen, Zuläufen und Einkaufspreisen](https://raw.githubusercontent.com/erp4us-org/.github/main/profile/products.jpg)
 
 </details>
 
-**Early development.** These screenshots show the [Angular workspace](https://github.com/erp4us-org/erp4us-ui/tree/dc8db3cf91832482e524724079b1e2394b49ec96) running with synthetic NovaMotion data.
-Use fictional data for evaluation. Our first goal is to take a small machine builder from quotation
-through purchasing and goods receipt to shipment.
+**In Entwicklung.** Die Bilder zeigen die [englische Oberfläche](https://github.com/erp4us-org/erp4us-ui/tree/dc8db3cf91832482e524724079b1e2394b49ec96) mit erfundenen Daten von NovaMotion. Bitte verwende beim Ausprobieren ebenfalls Testdaten.
 
-## Track orders across departments
+### <img src="https://raw.githubusercontent.com/erp4us-org/.github/main/profile/board.svg" width="22" height="22" alt=""> Aufträge auf dem Kanban-Board verfolgen
 
-Available now in the workspace, with synthetic data.
+Jede Karte zeigt, wo ein Auftrag steht. Fehlteile, Lieferverzug und überschrittene
+Termine sind direkt am Auftrag markiert.
 
-### <img src="https://raw.githubusercontent.com/erp4us-org/.github/main/profile/board.svg" width="22" height="22" alt=""> Order board
+![Zwölf Aufträge in fünf Phasen mit Hinweisen auf Fehlteile und Terminrisiken](https://raw.githubusercontent.com/erp4us-org/.github/main/profile/board.jpg)
 
-Every open order by stage, from order received through procurement, production and inspection
-to shipment. Cards flag missing parts, supply delays and overdue dates, so assembly sees which
-orders are waiting and sales sees which promises are at risk.
+### <img src="https://raw.githubusercontent.com/erp4us-org/.github/main/profile/history.svg" width="22" height="22" alt=""> In der Auftragsakte nachsehen
 
-![Order board with twelve orders in five stages; cards flagged Parts missing, Supply delay and Overdue](https://raw.githubusercontent.com/erp4us-org/.github/main/profile/board.jpg)
+Öffne eine Karte. Die Chronik zeigt, wann der Lieferant den Termin geändert hat.
+Angebot, Bestellungen, E-Mail und Anhang bleiben im Zusammenhang sichtbar.
 
-### <img src="https://raw.githubusercontent.com/erp4us-org/.github/main/profile/history.svg" width="22" height="22" alt=""> Order file with a timeline
+![Auftragsakte mit einer Bestellung, die zwei Tage nach dem Liefertermin eintrifft](https://raw.githubusercontent.com/erp4us-org/.github/main/profile/order-file.jpg)
 
-Open a card to see the linked quotation and purchase orders, a timeline with the supplier's
-revised delivery date, the mail that changed it and its attachment, and what to do next.
-The next person can see what changed and why.
+## <img src="https://raw.githubusercontent.com/erp4us-org/.github/main/profile/people.svg" width="22" height="22" alt=""> Bau mit uns
 
-![Blocked order file: a purchase order arrives two days after the delivery date, with the timeline and the next step](https://raw.githubusercontent.com/erp4us-org/.github/main/profile/order-file.jpg)
+Wo führt ihr heute noch eine zweite Liste? [Erzähl uns davon](https://github.com/erp4us-org/erp4us/discussions).
+Ein erfundenes Beispiel aus deinem Betrieb hilft uns schon. Auch bei Tests, Übersetzungen,
+Gestaltung und [Entwicklung](https://github.com/erp4us-org/erp4us/blob/main/CONTRIBUTING.md) kannst du mitmachen.
 
-[Tell us what you would need on the card](https://github.com/erp4us-org/erp4us/discussions).
-
-## <img src="https://raw.githubusercontent.com/erp4us-org/.github/main/profile/people.svg" width="22" height="22" alt=""> Build with us
-
-| Repository | Content |
+| Repository | Inhalt |
 |---|---|
-| [erp4us](https://github.com/erp4us-org/erp4us) | Business services (Rust), architecture, roadmap |
-| [erp4us-ui](https://github.com/erp4us-org/erp4us-ui) | Angular workspace with the assistant |
-| [erp4us-sdk](https://github.com/erp4us-org/erp4us-sdk) | Shared technical Rust libraries |
-| [erp4us-platform](https://github.com/erp4us-org/erp4us-platform) | Installation and operations |
-
-Tell us how your business handles a customer ordering ten units when only six are
-in stock. [Join the discussion](https://github.com/erp4us-org/erp4us/discussions) or
-[contribute](https://github.com/erp4us-org/erp4us/blob/main/CONTRIBUTING.md).
+| [erp4us](https://github.com/erp4us-org/erp4us) | Fachdienste (Rust), Architektur und Roadmap |
+| [erp4us-ui](https://github.com/erp4us-org/erp4us-ui) | Angular-Oberfläche mit Assistent |
+| [erp4us-sdk](https://github.com/erp4us-org/erp4us-sdk) | Gemeinsame Rust-Bibliotheken |
+| [erp4us-platform](https://github.com/erp4us-org/erp4us-platform) | Installation und Betrieb |
