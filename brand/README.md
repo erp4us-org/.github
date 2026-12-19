@@ -6,6 +6,8 @@
 
 | Einsatz | SVG | PNG |
 | --- | --- | --- |
+| Einzeilig auf hellem Grund | [SVG](svg/horizontal-light.svg) | [3033 × 300](png/horizontal-light.png) |
+| Einzeilig auf dunklem Grund | [SVG](svg/horizontal-dark.svg) | [3033 × 300](png/horizontal-dark.png) |
 | Zeichen auf hellem Grund | [SVG](svg/mark-light.svg) | [1024 px](png/mark-light.png) |
 | Zeichen auf dunklem Grund | [SVG](svg/mark-dark.svg) | [1024 px](png/mark-dark.png) |
 | Mit Schriftzug auf hellem Grund | [SVG](svg/lockup-light.svg) | [1464 × 300](png/lockup-light.png) |
