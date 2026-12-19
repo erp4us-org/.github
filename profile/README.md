@@ -10,21 +10,25 @@ Wir sind ein paar Ingenieure aus dem deutschen Maschinenbau. Wir hatten genug vo
 Listen, die andere Listen verwalten, und von Vorbesprechungen für Besprechungen.
 Wir wollen wieder Zeit haben, gute Maschinen zu bauen.
 
-**Not Another Business System** ist unser Leitgedanke. Mit erp4us entwickeln wir
-gemeinsam ein Open-Source-ERP für kleine Betriebe. Du kannst es selbst betreiben.
-Es bleibt auch für Unternehmen kostenlos, ohne kostenpflichtige Enterprise-Version.
+**Not Another Business System** ist ein gemeinschaftlich entwickeltes Open-Source-ERP aus dem deutschen Maschinenbau.
+Für den kleinen Handwerksbetrieb, den Sondermaschinenbauer und den mittelständischen Fertigungsbetrieb.
+Du entscheidest, wo es läuft, wie du es anpasst und wem deine Daten gehören.
 
-[Website](https://erp4us.org/) · [Installation](https://erp4us.org/docs/install/) · [Demos](https://erp4us.org/demos/) · [Roadmap](https://github.com/notbs-org/core/blob/main/ROADMAP.md)
+**Kostenlos. Für immer. Auch für Unternehmen.**
+
+[Website](https://notbs.org/) · [Installation](https://notbs.org/docs/install/) · [Demos](https://notbs.org/demos/) · [Roadmap](https://github.com/notbs-org/core/blob/main/ROADMAP.md)
 
 ## Können wir am Freitag liefern, wenn der Motor einen Tag später kommt?
 
-Die Antwort steckt in Einkauf, Lager und Vertrieb. Wir wollen, dass alle Beteiligten
-am selben Auftrag sehen, was fehlt, wer etwas zugesagt hat und was jetzt zu tun ist.
+Die Antwort steckt in Einkauf, Lager und Vertrieb. In kleinen und mittleren Unternehmen
+übernimmt oft eine Person mehrere dieser Aufgaben. Wir wollen, dass alle Beteiligten am
+selben Auftrag sehen, was fehlt, wer etwas zugesagt hat und was jetzt zu tun ist.
 
 ### <img src="https://raw.githubusercontent.com/notbs-org/.github/main/profile/search.svg" width="22" height="22" alt=""> Einen Artikel finden
 
-Suche nach `motor`, öffne einen Artikel und prüfe den Bestand. Du kannst auch dem
-Assistenten eine Anschlussfrage stellen. Vorgeschlagene Änderungen prüfst und bestätigst du selbst.
+Suche in der [Live-Demo](https://demo.notbs.org/) nach `motor`, öffne einen Artikel
+und prüfe den Bestand. Du kannst auch dem Assistenten eine Anschlussfrage stellen.
+Vorgeschlagene Änderungen prüfst und bestätigst du selbst.
 
 ![Suche mit einer Motorhalterung und zwei Motoren](https://raw.githubusercontent.com/notbs-org/.github/main/profile/search.jpg)
 
@@ -55,9 +59,11 @@ Angebot, Bestellungen, E-Mail und Anhang bleiben im Zusammenhang sichtbar.
 
 ## <img src="https://raw.githubusercontent.com/notbs-org/.github/main/profile/people.svg" width="22" height="22" alt=""> Bau mit uns
 
-Wo führt ihr heute noch eine zweite Liste? [Erzähl uns davon](https://github.com/notbs-org/core/discussions).
+Wo führt ihr heute noch eine zweite Liste? [Erzähl uns davon](https://github.com/orgs/notbs-org/discussions).
 Ein erfundenes Beispiel aus deinem Betrieb hilft uns schon. Auch bei Tests, Übersetzungen,
 Gestaltung und [Entwicklung](https://github.com/notbs-org/core/blob/main/CONTRIBUTING.md) kannst du mitmachen.
+
+Wenn du unsere Arbeit finanziell unterstützen möchtest, findest du uns auf [GitHub Sponsors](https://github.com/sponsors/notbs-org).
 
 | Repository | Inhalt |
 |---|---|
