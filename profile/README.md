@@ -1,8 +1,8 @@
-<img src="https://raw.githubusercontent.com/erp4us-org/erp4us-ui/main/public/brand/symbol.svg" width="54" alt="">
+<a href="https://github.com/notbs-org/.github/tree/main/brand"><img src="https://raw.githubusercontent.com/notbs-org/.github/main/brand/svg/app.svg" width="72" alt="Not Another Business System"></a>
 
-# erp4us
+# Not Another Business System
 
-[English](https://github.com/erp4us-org/.github/blob/main/profile/README.en.md) · [Manifest](https://github.com/erp4us-org/.github/blob/main/MANIFESTO.md) · [Vision](https://github.com/erp4us-org/.github/blob/main/VISION.md)
+[English](https://github.com/notbs-org/.github/blob/main/profile/README.en.md) · [Manifest](https://github.com/notbs-org/.github/blob/main/MANIFESTO.md) · [Vision](https://github.com/notbs-org/.github/blob/main/VISION.md)
 
 **Wir bauen Produkte. Keine Bürokratie.**
 
@@ -14,54 +14,54 @@ Wir wollen wieder Zeit haben, gute Maschinen zu bauen.
 gemeinsam ein Open-Source-ERP für kleine Betriebe. Du kannst es selbst betreiben.
 Es bleibt auch für Unternehmen kostenlos, ohne kostenpflichtige Enterprise-Version.
 
-[Website](https://erp4us.org/) · [Installation](https://erp4us.org/docs/install/) · [Demos](https://erp4us.org/demos/) · [Roadmap](https://github.com/erp4us-org/erp4us/blob/main/ROADMAP.md)
+[Website](https://erp4us.org/) · [Installation](https://erp4us.org/docs/install/) · [Demos](https://erp4us.org/demos/) · [Roadmap](https://github.com/notbs-org/core/blob/main/ROADMAP.md)
 
 ## Können wir am Freitag liefern, wenn der Motor einen Tag später kommt?
 
 Die Antwort steckt in Einkauf, Lager und Vertrieb. Wir wollen, dass alle Beteiligten
 am selben Auftrag sehen, was fehlt, wer etwas zugesagt hat und was jetzt zu tun ist.
 
-### <img src="https://raw.githubusercontent.com/erp4us-org/.github/main/profile/search.svg" width="22" height="22" alt=""> Einen Artikel finden
+### <img src="https://raw.githubusercontent.com/notbs-org/.github/main/profile/search.svg" width="22" height="22" alt=""> Einen Artikel finden
 
 Suche nach `motor`, öffne einen Artikel und prüfe den Bestand. Du kannst auch dem
 Assistenten eine Anschlussfrage stellen. Vorgeschlagene Änderungen prüfst und bestätigst du selbst.
 
-![Suche mit einer Motorhalterung und zwei Motoren](https://raw.githubusercontent.com/erp4us-org/.github/main/profile/search.jpg)
+![Suche mit einer Motorhalterung und zwei Motoren](https://raw.githubusercontent.com/notbs-org/.github/main/profile/search.jpg)
 
 <details>
 <summary>Tagesübersicht und Artikelliste ansehen</summary>
 
-![Tagesübersicht mit überfälligen Aufträgen und Lieferbestätigungen](https://raw.githubusercontent.com/erp4us-org/.github/main/profile/start.jpg)
+![Tagesübersicht mit überfälligen Aufträgen und Lieferbestätigungen](https://raw.githubusercontent.com/notbs-org/.github/main/profile/start.jpg)
 
-![Artikelliste mit verfügbaren Mengen, Zuläufen und Einkaufspreisen](https://raw.githubusercontent.com/erp4us-org/.github/main/profile/products.jpg)
+![Artikelliste mit verfügbaren Mengen, Zuläufen und Einkaufspreisen](https://raw.githubusercontent.com/notbs-org/.github/main/profile/products.jpg)
 
 </details>
 
-**In Entwicklung.** Die Bilder zeigen die [englische Oberfläche](https://github.com/erp4us-org/erp4us-ui/tree/dc8db3cf91832482e524724079b1e2394b49ec96) mit erfundenen Daten von NovaMotion. Bitte verwende beim Ausprobieren ebenfalls Testdaten.
+**In Entwicklung.** Die Bilder zeigen die [englische Oberfläche](https://github.com/notbs-org/ui/tree/dc8db3cf91832482e524724079b1e2394b49ec96) mit erfundenen Daten von NovaMotion. Bitte verwende beim Ausprobieren ebenfalls Testdaten.
 
-### <img src="https://raw.githubusercontent.com/erp4us-org/.github/main/profile/board.svg" width="22" height="22" alt=""> Aufträge auf dem Kanban-Board verfolgen
+### <img src="https://raw.githubusercontent.com/notbs-org/.github/main/profile/board.svg" width="22" height="22" alt=""> Aufträge auf dem Kanban-Board verfolgen
 
 Jede Karte zeigt, wo ein Auftrag steht. Fehlteile, Lieferverzug und überschrittene
 Termine sind direkt am Auftrag markiert.
 
-![Zwölf Aufträge in fünf Phasen mit Hinweisen auf Fehlteile und Terminrisiken](https://raw.githubusercontent.com/erp4us-org/.github/main/profile/board.jpg)
+![Zwölf Aufträge in fünf Phasen mit Hinweisen auf Fehlteile und Terminrisiken](https://raw.githubusercontent.com/notbs-org/.github/main/profile/board.jpg)
 
-### <img src="https://raw.githubusercontent.com/erp4us-org/.github/main/profile/history.svg" width="22" height="22" alt=""> In der Auftragsakte nachsehen
+### <img src="https://raw.githubusercontent.com/notbs-org/.github/main/profile/history.svg" width="22" height="22" alt=""> In der Auftragsakte nachsehen
 
 Öffne eine Karte. Die Chronik zeigt, wann der Lieferant den Termin geändert hat.
 Angebot, Bestellungen, E-Mail und Anhang bleiben im Zusammenhang sichtbar.
 
-![Auftragsakte mit einer Bestellung, die zwei Tage nach dem Liefertermin eintrifft](https://raw.githubusercontent.com/erp4us-org/.github/main/profile/order-file.jpg)
+![Auftragsakte mit einer Bestellung, die zwei Tage nach dem Liefertermin eintrifft](https://raw.githubusercontent.com/notbs-org/.github/main/profile/order-file.jpg)
 
-## <img src="https://raw.githubusercontent.com/erp4us-org/.github/main/profile/people.svg" width="22" height="22" alt=""> Bau mit uns
+## <img src="https://raw.githubusercontent.com/notbs-org/.github/main/profile/people.svg" width="22" height="22" alt=""> Bau mit uns
 
-Wo führt ihr heute noch eine zweite Liste? [Erzähl uns davon](https://github.com/erp4us-org/erp4us/discussions).
+Wo führt ihr heute noch eine zweite Liste? [Erzähl uns davon](https://github.com/notbs-org/core/discussions).
 Ein erfundenes Beispiel aus deinem Betrieb hilft uns schon. Auch bei Tests, Übersetzungen,
-Gestaltung und [Entwicklung](https://github.com/erp4us-org/erp4us/blob/main/CONTRIBUTING.md) kannst du mitmachen.
+Gestaltung und [Entwicklung](https://github.com/notbs-org/core/blob/main/CONTRIBUTING.md) kannst du mitmachen.
 
 | Repository | Inhalt |
 |---|---|
-| [erp4us](https://github.com/erp4us-org/erp4us) | Fachdienste (Rust), Architektur und Roadmap |
-| [erp4us-ui](https://github.com/erp4us-org/erp4us-ui) | Angular-Oberfläche mit Assistent |
-| [erp4us-sdk](https://github.com/erp4us-org/erp4us-sdk) | Gemeinsame Rust-Bibliotheken |
-| [erp4us-platform](https://github.com/erp4us-org/erp4us-platform) | Installation und Betrieb |
+| [core](https://github.com/notbs-org/core) | Fachdienste (Rust), Architektur und Roadmap |
+| [ui](https://github.com/notbs-org/ui) | Angular-Oberfläche mit Assistent |
+| [sdk](https://github.com/notbs-org/sdk) | Gemeinsame Rust-Bibliotheken |
+| [platform](https://github.com/notbs-org/platform) | Installation und Betrieb |
